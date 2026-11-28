@@ -1,33 +1,32 @@
-# Wayfarer Travel Kit / 归途旅装
+# Wayfarer Travel Kit
 
-A content mod for **Minecraft 26.3 / Forge 66** - five material tiers, a fourth dimension, six bosses, five generated structures and a compact power network.
+> Minecraft **26.3** / **Forge 66.x** · single mod · client + server
 
-[中文说明](README.md) | Downloads are in the [Releases](../../releases) tab.
+A journey-themed equipment and content mod: a starter kit, four material tiers
+(lava, void, star, abyss), ruins, six bosses, 26 mobs and a small tech age with
+its own energy network.
 
 ## Install
 
-1. Minecraft 26.3 + Forge 66.x + Java 25
-2. Drop `wayfarer-26.3-x.y.z.jar` into `.minecraft/mods`
-3. Launch - press **R** in game for the recipe book
+1. Forge **26.3-66.x** + **Java 25**.
+2. Drop `wayfarer-26.3-2.3.2.jar` into `.minecraft/mods/`.
+3. Launch. Everything is available in the creative tab "Wayfarer Travel Kit".
 
-## Contents
+No dependencies.
 
-122 items / 32 blocks / 26 mobs / 81 recipes / 6 structures / 4 advancements
+## Highlights
 
-- **Tiers**: fireproof wood -> lava -> void -> star -> abyss
-- **Dimension**: the Abyss (gateway block, exclusive ores, 2 structures, 1 boss, neutral NPC)
-- **Bosses**: six, all summoned from the Summon Altar
-- **Machines**: cables, cells, void generator, electric furnace, pipes, auto-crafter, teleporter, multiblock core
-- **Utilities**: bestiary, recipe book, ore detector, waypoint shard, backpack, blueprint, energy HUD
-- **Commands**: `/sethome` `/home` `/back` `/wayfarer help|locate|bestiary|energy`
+- Traveller blade / pickaxe, Home Compass (`/sethome`, `/home`), grave on death.
+- Four tiers: lava (nether), void (end), star (bosses + loot), abyss (custom dimension).
+- Ruins: firelands village, void temple, lava temple, abyss ruin, abyss obelisk, factory ruin.
+- Six bosses summoned at a **summoning altar** with the matching material.
+- 26 mobs with elite variants (3%), taming, riding, herd alert, predators.
+- Tech age: cables, energy cells, void generator, electric furnace, auto crafter,
+  item pipes, teleporter, factory core — every machine has a panel (shift + empty hand).
+- Built-in recipe book (`R`), bestiary item, crosshair info, `/back`, `/wayfarer locate`.
 
-## Known limitations
+## Notes
 
-- Firelands biome requires a **new world**
-- Nether "lava sea" is lakes, not a separate biome
-- Abyss weather is static; its fluid is a gel block
-- Most new mobs reuse vanilla geometry (custom models: Ember Wisp, Ash Wraith)
-
-## License
-
-MIT
+- The Firelands biome only appears in **newly created worlds**.
+- "Lava sea" is a nether lava-lake feature, not a separate biome id.
+- Boss music reuses the vanilla Pigstep record.
